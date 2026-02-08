@@ -1,0 +1,8 @@
+﻿
+> fe-react@0.0.0 build C:\Users\user\Documents\Professional-class-react\FE-3rd-sem
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 18 modules transformed.
+ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.
